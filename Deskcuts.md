@@ -1,10 +1,17 @@
-This add-on is needed especially because there is no easy wizard I found to create a .desktop file on Linux systems.
+This is the Wiki homepage of the planned add-on for Firefox named __*Deskcuts*__. This add-on is needed especially because there is no easy wizard I found to create a `.desktop` file on Linux systems.
 
 ### Planned Features
 #### Linux
 * Creation of `.desktop` files using [GitHubGIST :: Noitidart / _ff-addon-snippet-writeDotDesktop.js](https://gist.github.com/Noitidart/fa7f31524a939f1017fd)
   * Can launch shell scripts
 
+#### Windows
+* When creating a shortcut for windows on Win7+ check if the target path has a `System.AppModelUser.ID` and if it does then take that for the shortcut created
+
+### Mac OSX
+* Based on this guide here: [Asa Dotzler Blog :: Shortcut to launch a specific profile on Macs](http://asadotzler.com/archives/2008/08/shortcut_to_lau.html)
+
 ### Icon Ideas
 * https://www.iconfinder.com/icons/284801/eject_external_file_link_icon#size=256
+
   ![](https://cdn4.iconfinder.com/data/icons/peppyicons-rounded/512/eject-256.png)
