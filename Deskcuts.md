@@ -8,7 +8,7 @@ This is the Wiki homepage of the planned add-on for Firefox named __*Deskcuts*__
 #### Windows
 * When creating a shortcut for windows on Win7+ check if the target path has a `System.AppModelUser.ID` and if it does then take that for the shortcut created
 
-### Mac OSX
+#### Mac OSX
 * Based on this guide here: [Asa Dotzler Blog :: Shortcut to launch a specific profile on Macs](http://asadotzler.com/archives/2008/08/shortcut_to_lau.html)
 
 ### Icon Ideas
