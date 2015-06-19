@@ -4,7 +4,7 @@ This is the Wiki homepage of the planned add-on for Firefox named __*Deskcuts*__
 #### Linux
 * Creation of `.desktop` files using [GitHubGIST :: Noitidart / _ff-addon-snippet-writeDotDesktop.js](https://gist.github.com/Noitidart/fa7f31524a939f1017fd)
   * Can launch shell scripts
-
+* Details on .desktop files: http://www.linux.org/threads/desktop-entry-files-and-xdg-open.6543/
 
 #### <strike>Windows</strike>
 * <strike>When creating a shortcut for windows on Win7+ check if the target path has a `System.AppModelUser.ID` and if it does then take that for the shortcut created</strike>
