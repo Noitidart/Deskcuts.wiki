@@ -9,7 +9,10 @@ This is the Wiki homepage of the planned add-on for Firefox named __*Deskcuts*__
 #### <strike>Windows</strike>
 * <strike>When creating a shortcut for windows on Win7+ check if the target path has a `System.AppModelUser.ID` and if it does then take that for the shortcut created</strike>
 * Actually maybe bring hard link support here
-
+  * http://superuser.com/questions/255731/make-a-hard-link-without-extra-programs-in-windows-7
+    * this doen't work with network volumes
+    * Hard links only works within the same disk. You can't hard link over the network
+    * "Hard links" refer to the same hard-drive location, over a network you are use different hard drives for each machine
 #### Mac OSX
 * Based on this guide here: [GitHubGIST :: mozillaZine Asa Dotzler Blog - Shortcut to launch a specific profile on Macs](https://gist.github.com/Noitidart/5eab97738f2f98599525)
 
